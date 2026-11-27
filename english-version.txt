@@ -1,0 +1,25 @@
+Steel Vanguard — Game Info (English)
+====================================
+
+Title:
+Steel Vanguard — Frontline Tank Defense
+
+Category:
+Arcade (Action Shooter · Defense · Wave Survival · War · 2D Cartoon · Single-player · Browser · Free)
+
+TAGS:
+Arcade, Action Shooter, Defense Game, Wave Survival, War, Tank Game, 2D Cartoon, Single-player, Aim-and-Shoot, Boss Battles, Power-Up Airdrops, Combo Multiplier, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Keyboard Controls, Mouse Controls, Touch Controls
+
+Short Description:
+Steel Vanguard is a cartoon arcade defense game. Pilot the Vanguard main battle tank and hold the front against endless enemy air fleets: blast recon drones, crack heavy bombers with charged splash shells, intercept gunship plasma bombs, catch parachute airdrop crates for power-ups, and destroy the siege airship Kessler in boss duels. 9 escalating waves with 3 boss fights and a grand finale, combo heat up to ×5, six airdrop supply types. Free in your browser, no download, no install.
+
+How to Play:
+Every dusk the enemy air fleet hammers the front line, and you're the last gunner in the Vanguard tank. Roll the tank left and right along the line with A and D or the arrow keys (or drag along the bottom half of the screen on mobile). Aim by moving your pointer — the barrel follows wherever you point. Click, tap or hit SPACE to fire a quick armor-piercing shell straight at the cursor.
+
+Two firing modes cover different targets. A tap-shot is a single armor-piercing round: perfect for popping recon drones in one hit. Hold for at least 0.38 seconds to charge a splash shell — it costs 3 rounds, but it's the only thing that cracks heavy bombers in one blast, and its splash radius saves you when the air fleet stacks up. Gunships also lob plasma bombs at your hull; those have to be intercepted mid-air before they shake the tank apart.
+
+The combo heat system rewards a fast hand. Land hits within 2.6 seconds of each other to stoke the combo meter; the multiplier climbs up to ×5, and everything you earn during that window — points, ammo, crates — is multiplied. The meter cools fast, so the scoring line is thinning the sky continuously rather than pausing between kills.
+
+Supply crates drift down on parachutes. Catch them before they hit the ground: rounds refill your ammo, energy shields absorb incoming blasts, repair kits restore your hull, time charges add seconds to the wave timer, score stars pay big points, and double-fire doubles every shot you land for a window. The drop timing is what turns a messy wave into a high-score run.
+
+Every third wave, the siege airship Kessler itself descends. It rains plasma shells, launches its drone escort, and dive-bombs your position — punch through its hull to hold the line. Waves 3 and 6 are boss duels, and wave 9 is the grand finale with everything it's got. The art is hand-crafted vector war world: scorched front line, ruined skyline, enemy air fleet, the Kessler airship, rust and battle damage texture, with fully synthesized original music and sound effects. Move, aim, fire, and hold the front.
